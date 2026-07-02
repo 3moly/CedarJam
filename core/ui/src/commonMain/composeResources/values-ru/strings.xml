@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+    <string name="home">Главная</string>
+    <string name="graph">Граф</string>
+    <string name="tags">Теги</string>
+    <string name="collections">Коллекции</string>
+    <string name="resources">Ресурсы</string>
+    <string name="files">Файлы</string>
+    <string name="storage">Хранилище</string>
+
+    <string name="f_settings_title">Настройки</string>
+    <string name="f_settings_options">Опции</string>
+    <string name="f_settings_general_title">Общее</string>
+    <string name="f_settings_general_appearance">Внешний вид</string>
+    <string name="language">Язык</string>
+    <string name="primary_color">Основной цвет</string>
+    <string name="wiki_links">Вики-ссылки</string>
+    <string name="short_name">Короткое имя</string>
+    <string name="relative_path">Относительный путь</string>
+    <string name="upload_new_font">Загрузить шрифт</string>
+    <string name="density">Плотность</string>
+    <string name="font_scale">Масштаб шрифта</string>
+    <string name="sync">Синхронизация</string>
+    <string name="preparing">Подготовка…</string>
+
+    <string name="theme">Тема</string>
+    <string name="light">Светлая</string>
+    <string name="dark">Тёмная</string>
+
+    <string name="create_new_workspace">Создать рабочее пространство</string>
+    <string name="workspace_name">имя рабочего пространства</string>
+    <string name="workspace_fullpath">полный путь рабочего пространства</string>
+    <string name="workspaces">Рабочие пространства</string>
+    <string name="create_workspace">Создать рабочее пространство</string>
+    <string name="select_workspace">Выбрать рабочее пространство</string>
+    <string name="database_not_created">База данных не создана</string>
+    <string name="create_database">Создать базу данных для этого пространства</string>
+
+    <string name="create">Создать</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="done">Готово</string>
+    <string name="select">Выбрать</string>
+    <string name="rename">Переименовать</string>
+    <string name="connect">Связать</string>
+    <string name="compress">Сжать</string>
+    <string name="change_type">Изменить тип</string>
+    <string name="search">Поиск…</string>
+    <string name="untitled">Без названия</string>
+    <string name="delete_this_item">Удалить этот элемент?</string>
+
+    <string name="review">Повторение</string>
+    <string name="study">Учить</string>
+    <string name="show_answer">Показать ответ</string>
+    <string name="check">Проверить</string>
+    <string name="again">Снова</string>
+    <string name="hard">Трудно</string>
+    <string name="good">Хорошо</string>
+    <string name="easy">Легко</string>
+    <string name="nothing_due">Нет карточек к повторению 🎉</string>
+    <string name="flash_cards">Карточки</string>
+
+    <string name="import_action">Импорт</string>
+    <string name="import_rows">Импорт строк</string>
+    <string name="import_paste_hint">Вставьте по одному элементу в строке. Колонки (Tab, ; или ,) соответствуют названию, переводу, произношению, примеру.</string>
+    <string name="export_to_anki">Экспорт в Anki</string>
+    <string name="import_from_anki">Импорт из Anki</string>
+    <string name="quick_add_hint">Быстрое добавление — введите слово и нажмите Enter</string>
+    <string name="save_view">Сохранить вид</string>
+    <string name="create_collection_row">Создать строку коллекции</string>
+
+    <string name="add_tag">Добавить тег</string>
+    <string name="open_row">Открыть строку</string>
+    <string name="delete_row">Удалить строку</string>
+    <string name="no_image">Нет изображения</string>
+    <string name="no_video">Нет видео</string>
+    <string name="search_tags">Поиск тегов…</string>
+    <string name="no_tags_found">Теги не найдены</string>
+    <string name="select_tag">Выбрать тег</string>
+    <string name="link_tag_to_tag">Связать тег с тегом</string>
+    <string name="connect_tags">Связать теги</string>
+    <string name="first_tag">Первый тег</string>
+    <string name="second_tag">Второй тег</string>
+    <string name="linked_connections">связанных соединений</string>
+    <string name="linked_references_tags">Связанные ссылки (теги)</string>
+
+    <string name="add_property">Добавить свойство</string>
+    <string name="annotation_label">Аннотация:</string>
+    <string name="translation">Перевод</string>
+    <string name="pronunciation">Произношение</string>
+    <string name="example_sentence">Пример предложения</string>
+    <string name="mod_time">Время изменения</string>
+    <string name="web_link">Веб-ссылка</string>
+    <string name="file_path">Путь к файлу</string>
+    <string name="rating_stars">Рейтинг / Звёзды</string>
+    <string name="srs_title">Интервальное повторение (SRS)</string>
+    <string name="srs_next_review">След. повторение</string>
+    <string name="srs_interval">Интервал</string>
+    <string name="srs_ease">Коэффициент легкости</string>
+    <string name="srs_reviews">Повторений</string>
+    <string name="srs_lapses">Ошибок</string>
+    <string name="srs_last_reviewed">Посл. повторение</string>
+    <string name="progress_current">Текущий прогресс</string>
+    <string name="progress_max">Макс. прогресс</string>
+    <string name="completed">Завершено</string>
+    <string name="created_time">Время создания</string>
+    <string name="open_in_browser">Открыть в браузере</string>
+    <string name="open_file">Открыть файл</string>
+    <string name="srs_no_history">Нет истории SRS</string>
+
+    <string name="due">К повторению</string>
+    <string name="this_week">За неделю</string>
+    <string name="words">Слова</string>
+    <string name="lists">Списки</string>
+    <string name="points">Очки</string>
+
+    <string name="command_palette_hint">Перейти к коллекции, тегу или заметке…</string>
+    <string name="select_color">Выбрать цвет</string>
+    <string name="add_config">Добавить конфигурацию</string>
+    <string name="new_config_name">Название новой конфигурации</string>
+
+    <string name="name">Название</string>
+    <string name="progress">Прогресс</string>
+    <string name="rows">Строки</string>
+    <string name="annotations">Аннотации</string>
+    <string name="unknown">Неизвестно</string>
+    <string name="database_label">База данных:</string>
+    <string name="file_types">Типы файлов:</string>
+    <string name="storage_by_extension">Хранилище по расширению:</string>
+    <string name="to_download">к загрузке…</string>
+    <string name="to_upload">к выгрузке…</string>
+    <string name="highlight">Выделение</string>
+
+    <string name="reviewed_cards">Повторено карточек: %1$s 🎉</string>
+    <string name="answer_is">Ответ: %1$s</string>
+    <string name="correct">Верно ✓</string>
+    <string name="linked_references_count">Связанные ссылки (%1$s)</string>
+    <string name="files_size">размер файлов: %1$s</string>
+    <string name="all_files">всего файлов: %1$s</string>
+    <string name="progress_label">прогресс: %1$s/%2$s</string>
+    <string name="row_label">Строка %1$s</string>
+    <string name="page_label">страница: %1$s</string>
+    <string name="stars_count">звёзд: %1$s</string>
+    <string name="node_collection">Коллекция %1$s</string>
+    <string name="node_collection_row">Строка коллекции %1$s</string>
+    <string name="node_file">Файл %1$s</string>
+    <string name="node_unknown">Неизвестно: %1$s</string>
+
+    <string name="learning_statistics">Статистика обучения</string>
+    <string name="activity">Активность</string>
+    <string name="streak">Серия</string>
+    <string name="reviews">Повторения</string>
+    <string name="new_cards">Новые</string>
+    <string name="learning_cards">Изучаются</string>
+    <string name="mature_cards">Выучены</string>
+    <string name="total_reviews">Всего повторений</string>
+    <string name="less">Меньше</string>
+    <string name="more">Больше</string>
+    <string name="history">История</string>
+
+    <string name="create_markdown_file">Создать markdown-файл</string>
+    <string name="create_canvas_file">Создать canvas-файл</string>
+    <string name="upload_file">Загрузить файл</string>
+    <string name="upload_as_resource">Загрузить как ресурс</string>
+    <string name="export_as_zip">Экспортировать в Zip</string>
+    <string name="show_in_finder">Показать в Finder</string>
+    <string name="change_color">Изменить цвет</string>
+
+    <!-- Collection filters & columns -->
+    <string name="filter_all">Все</string>
+    <string name="filter_todo">Не сделано</string>
+    <string name="filter_tag">Фильтр по тегу</string>
+    <string name="tag_filter_active">Тег: %1$s  ✕</string>
+    <string name="col_word">Слово</string>
+    <string name="col_example">Пример</string>
+    <string name="points_abbr">Очк.</string>
+    <string name="col_modified">Изменено</string>
+    <string name="time_just_now">только что</string>
+    <string name="time_minutes_ago">%1$s мин назад</string>
+    <string name="time_hours_ago">%1$s ч назад</string>
+    <string name="time_days_ago">%1$s дн назад</string>
+
+    <!-- Review modes -->
+    <string name="mode_flashcard">Карточка</string>
+    <string name="mode_choice">Выбор</string>
+    <string name="mode_typing">Ввод</string>
+    <string name="mode_cloze">Пропуск</string>
+
+    <!-- Add collection row dialog -->
+    <string name="cat_word">Слово</string>
+    <string name="cat_video">Видео</string>
+    <string name="cat_book">Книга</string>
+    <string name="cat_anime">Аниме</string>
+    <string name="add_row_name_word">Слово / Название (обязательно)</string>
+    <string name="add_row_name_video">Название видео (обязательно)</string>
+    <string name="add_row_name_book">Название книги (обязательно)</string>
+    <string name="add_row_name_anime">Название аниме (обязательно)</string>
+    <string name="add_row_name_all">Название (обязательно)</string>
+    <string name="add_row_translation_book">Автор / Описание / Заметки</string>
+    <string name="add_row_translation_anime">Заметки / Описание</string>
+    <string name="add_row_weblink_video">YouTube / Веб-ссылка</string>
+    <string name="add_row_weblink_book">Веб-сайт / Ссылка</string>
+    <string name="add_row_weblink_anime">Ссылка для просмотра</string>
+    <string name="add_row_total_pages">Всего страниц</string>
+    <string name="add_row_total_episodes">Всего серий</string>
+    <string name="add_row_progress_max">Макс. прогресс</string>
+
+    <!-- Misc labels & content descriptions -->
+    <string name="add_image">Добавить изображение</string>
+    <string name="cd_add">Добавить</string>
+    <string name="open_pdf">Открыть PDF</string>
+    <string name="open_link">Открыть ссылку</string>
+    <string name="play_video">Воспроизвести видео</string>
+    <string name="pdf_preview">Предпросмотр PDF</string>
+    <string name="brightness">Яркость</string>
+
+    <string name="direction_forward">Прямой</string>
+    <string name="direction_reverse">Обратный</string>
+    <string name="direction_mixed">Смешанный</string>
+    <string name="leech">Проблемная</string>
+    <string name="tap_to_reveal">Нажмите, чтобы показать</string>
+
+    <string name="part_of_speech">Часть речи</string>
+    <string name="gender">Род</string>
+
+    <string name="tpl_blank">Пустая заметка</string>
+    <string name="tpl_daily">Ежедневная заметка</string>
+    <string name="tpl_vocabulary">Словарная запись</string>
+    <string name="tpl_book">Заметка о книге</string>
+
+    <string name="links_from_here_count">Ссылки отсюда (%1$s)</string>
+
+    <string name="unlinked_mentions_count">Неявные упоминания (%1$s)</string>
+    <string name="link_mention">Связать</string>
+
+    <string name="today">Сегодня</string>
+
+    <string name="dict_lookup">Словарь</string>
+    <string name="dict_search">Искать</string>
+    <string name="dict_not_found">Определение не найдено</string>
+    <string name="dict_add">Добавить карточку</string>
+
+    <string name="outline_count">Структура (%1$s)</string>
+
+    <string name="coverage_label">Покрытие</string>
+
+    <string name="review_note">Повторение</string>
+    <string name="review_new">Новая</string>
+    <string name="review_due">К повторению</string>
+    <string name="review_next_in_days">Через %1$s дн</string>
+    <string name="page_number">Страница %1$s</string>
+    <string name="sort_by">Сортировка</string>
+    <string name="sort_date_newest">Сначала новые</string>
+    <string name="sort_date_oldest">Сначала старые</string>
+    <string name="sort_book">Книга</string>
+    <string name="sort_page">Страница</string>
+    <string name="all_books">Все книги</string>
+    <string name="no_annotations">Пока нет аннотаций</string>
+
+    <!-- Practice / MIDI trainer -->
+    <string name="practice">Практика</string>
+    <string name="sight_reading">Чтение с листа</string>
+    <string name="play_along">Игра по нотам</string>
+    <string name="ear_training">Развитие слуха</string>
+    <string name="play_what_you_hear">Повтори на слух</string>
+    <string name="sight_reading_desc">Прочитай ноту на нотоносце и сыграй её.</string>
+    <string name="play_along_desc">Проходи MIDI-файл нота за нотой.</string>
+    <string name="ear_training_desc">Определяй интервалы и аккорды на слух.</string>
+    <string name="play_what_you_hear_desc">Прослушай короткую фразу и повтори её.</string>
+    <string name="midi_device">MIDI-устройство</string>
+    <string name="no_midi_device">Нет MIDI-устройства — используй экранное пианино</string>
+    <string name="on_screen_piano">Экранное пианино</string>
+    <string name="refresh_devices">Обновить</string>
+    <string name="recent_notes">Последние ноты</string>
+    <string name="coming_soon">Скоро</string>
+    <string name="score">Очки</string>
+    <string name="wrong">Неверно ✗</string>
+    <string name="next">Дальше</string>
+    <string name="difficulty">Сложность</string>
+    <string name="treble_clef">Скрипичный</string>
+    <string name="bass_clef">Басовый</string>
+    <string name="grand_staff">Большой нотоносец</string>
+    <string name="exercise_source">Источник</string>
+    <string name="generated_exercises">Встроенные упражнения</string>
+    <string name="workspace_midi">MIDI-файлы рабочей области</string>
+    <string name="no_midi_files">В этой рабочей области нет MIDI-файлов</string>
+    <string name="interval">Интервал</string>
+    <string name="chord">Аккорд</string>
+    <string name="replay">Повторить</string>
+    <string name="accuracy">Точность</string>
+    <string name="identify_by_ear">Сыграй или выбери, что услышал</string>
+    <string name="duplicate_entry_error">Нельзя создать дубликат — элемент с таким именем уже существует</string>
+    <string name="entries_count">записей: %1$s</string>
+    <string name="srs_enable">Включить карточки</string>
+    <string name="srs_disable">Выключить карточки</string>
+    <string name="active_cards">Активные карточки</string>
+    <string name="active_cards_count">активных: %1$s</string>
+    <string name="active_cards_dialog_title">Активные карточки по коллекциям</string>
+    <string name="mode_needs_translation">Добавьте перевод к карточке, чтобы использовать «Выбор» и «Ввод»</string>
+    <string name="mode_needs_cloze">Добавьте пример с пропуском, например {{c1::слово}}, чтобы использовать «Пропуск»</string>
+</resources>

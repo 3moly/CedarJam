@@ -1,0 +1,5 @@
+-- Per-collection flashcard/SRS opt-in. Existing collections default to 0 (off) so the
+-- Study button and per-row SRS stats stay hidden until the user enables learning for a
+-- collection via the "..." menu. See DataCollection.sq.
+
+ALTER TABLE DataCollection ADD COLUMN srsEnabled INTEGER NOT NULL DEFAULT 0;

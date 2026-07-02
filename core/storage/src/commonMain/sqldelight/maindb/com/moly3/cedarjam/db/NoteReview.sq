@@ -1,0 +1,41 @@
+-- Spaced-repetition state for notes (B3 — reviewable notes), keyed by the note's
+-- workspace-relative path. All SRS columns nullable; a row only exists once a note
+-- has been graded at least once. See migrations/10.sqm.
+CREATE TABLE NoteReview (
+  relativePath TEXT NOT NULL PRIMARY KEY,
+  nextReviewTime INTEGER,
+  intervalDays REAL,
+  easeFactor REAL,
+  reviewCount INTEGER,
+  lapses INTEGER,
+  lastReviewedTime INTEGER,
+  modifiedTime INTEGER NOT NULL
+);
+
+selectAll:
+SELECT *
+FROM NoteReview;
+
+selectByPath:
+SELECT *
+FROM NoteReview
+WHERE relativePath = :relativePath;
+
+getDueCount:
+SELECT COUNT(*)
+FROM NoteReview
+WHERE nextReviewTime IS NOT NULL AND nextReviewTime <= :now;
+
+upsert:
+INSERT OR REPLACE INTO NoteReview(
+  relativePath, nextReviewTime, intervalDays, easeFactor,
+  reviewCount, lapses, lastReviewedTime, modifiedTime
+)
+VALUES (
+  :relativePath, :nextReviewTime, :intervalDays, :easeFactor,
+  :reviewCount, :lapses, :lastReviewedTime, :modifiedTime
+);
+
+deleteByPath:
+DELETE FROM NoteReview
+WHERE relativePath = :relativePath;

@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+    <string name="home">Home</string>
+    <string name="graph">Graph</string>
+    <string name="tags">Tags</string>
+    <string name="collections">Collections</string>
+    <string name="resources">Resources</string>
+    <string name="files">Files</string>
+    <string name="storage">Storage</string>
+
+    <string name="f_settings_title">Settings</string>
+    <string name="f_settings_options">Options</string>
+    <string name="f_settings_general_title">General</string>
+    <string name="f_settings_general_appearance">Appearance</string>
+    <string name="language">Language</string>
+    <string name="primary_color">Primary color</string>
+    <string name="wiki_links">Wiki links</string>
+    <string name="short_name">Short name</string>
+    <string name="relative_path">Relative path</string>
+    <string name="upload_new_font">Upload new font</string>
+    <string name="density">Density</string>
+    <string name="font_scale">Font scale</string>
+    <string name="sync">Sync</string>
+    <string name="preparing">Preparing…</string>
+
+    <string name="theme">Theme</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+
+    <string name="create_new_workspace">Create new workspace</string>
+    <string name="workspace_name">workspace name</string>
+    <string name="workspace_fullpath">workspace fullpath</string>
+    <string name="workspaces">Workspaces</string>
+    <string name="create_workspace">Create workspace</string>
+    <string name="select_workspace">Select workspace</string>
+    <string name="database_not_created">Database is not created</string>
+    <string name="create_database">Create database for this workspace</string>
+
+    <string name="create">Create</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="done">Done</string>
+    <string name="select">Select</string>
+    <string name="rename">Rename</string>
+    <string name="connect">Connect</string>
+    <string name="compress">Compress</string>
+    <string name="change_type">Change type</string>
+    <string name="search">Search…</string>
+    <string name="untitled">Untitled</string>
+    <string name="delete_this_item">Delete this item?</string>
+
+    <string name="review">Review</string>
+    <string name="study">Study</string>
+    <string name="show_answer">Show answer</string>
+    <string name="check">Check</string>
+    <string name="again">Again</string>
+    <string name="hard">Hard</string>
+    <string name="good">Good</string>
+    <string name="easy">Easy</string>
+    <string name="nothing_due">Nothing due 🎉</string>
+    <string name="flash_cards">Flash cards</string>
+
+    <string name="import_action">Import</string>
+    <string name="import_rows">Import rows</string>
+    <string name="import_paste_hint">Paste one item per line. Columns (Tab, ; or ,) map to name, translation, pronunciation, example.</string>
+    <string name="export_to_anki">Export to Anki</string>
+    <string name="import_from_anki">Import from Anki</string>
+    <string name="quick_add_hint">Quick add — type a word, press Enter</string>
+    <string name="save_view">Save view</string>
+    <string name="create_collection_row">Create collection row</string>
+
+    <string name="add_tag">Add tag</string>
+    <string name="open_row">Open row</string>
+    <string name="delete_row">Delete row</string>
+    <string name="no_image">No image</string>
+    <string name="no_video">No video</string>
+    <string name="search_tags">Search tags…</string>
+    <string name="no_tags_found">No tags found</string>
+    <string name="select_tag">Select tag</string>
+    <string name="link_tag_to_tag">Link tag to tag</string>
+    <string name="connect_tags">Connect tags</string>
+    <string name="first_tag">First tag</string>
+    <string name="second_tag">Second tag</string>
+    <string name="linked_connections">linked connections</string>
+    <string name="linked_references_tags">Linked references (Tags)</string>
+
+    <string name="add_property">Add property</string>
+    <string name="annotation_label">Annotation:</string>
+    <string name="translation">Translation</string>
+    <string name="pronunciation">Pronunciation</string>
+    <string name="example_sentence">Example sentence</string>
+    <string name="mod_time">Mod time</string>
+    <string name="web_link">Web link</string>
+    <string name="file_path">File path</string>
+    <string name="rating_stars">Rating / Stars</string>
+    <string name="srs_title">Spaced Repetition (SRS)</string>
+    <string name="srs_next_review">Next Review</string>
+    <string name="srs_interval">Interval</string>
+    <string name="srs_ease">Ease Factor</string>
+    <string name="srs_reviews">Reviews Count</string>
+    <string name="srs_lapses">Lapses</string>
+    <string name="srs_last_reviewed">Last Reviewed</string>
+    <string name="progress_current">Current Progress</string>
+    <string name="progress_max">Max Progress</string>
+    <string name="completed">Completed</string>
+    <string name="created_time">Created Time</string>
+    <string name="open_in_browser">Open in browser</string>
+    <string name="open_file">Open file</string>
+    <string name="srs_no_history">No SRS history yet</string>
+
+    <string name="due">Due</string>
+    <string name="this_week">This week</string>
+    <string name="words">Words</string>
+    <string name="lists">Lists</string>
+    <string name="points">Points</string>
+
+    <string name="command_palette_hint">Jump to a collection, tag or note…</string>
+    <string name="select_color">Select color</string>
+    <string name="add_config">Add config</string>
+    <string name="new_config_name">New config name</string>
+
+    <string name="name">Name</string>
+    <string name="progress">Progress</string>
+    <string name="rows">Rows</string>
+    <string name="annotations">Annotations</string>
+    <string name="unknown">Unknown</string>
+    <string name="database_label">Database:</string>
+    <string name="file_types">File types:</string>
+    <string name="storage_by_extension">Storage by extension:</string>
+    <string name="to_download">to download…</string>
+    <string name="to_upload">to upload…</string>
+    <string name="highlight">Highlight</string>
+
+    <string name="reviewed_cards">Reviewed %1$s cards 🎉</string>
+    <string name="answer_is">Answer: %1$s</string>
+    <string name="correct">Correct ✓</string>
+    <string name="linked_references_count">Linked references (%1$s)</string>
+    <string name="files_size">files size: %1$s</string>
+    <string name="all_files">all files: %1$s</string>
+    <string name="progress_label">progress: %1$s/%2$s</string>
+    <string name="row_label">Row %1$s</string>
+    <string name="page_label">page: %1$s</string>
+    <string name="stars_count">%1$s stars</string>
+    <string name="node_collection">Collection %1$s</string>
+    <string name="node_collection_row">CollectionRow %1$s</string>
+    <string name="node_file">File %1$s</string>
+    <string name="node_unknown">Unknown: %1$s</string>
+
+    <string name="learning_statistics">Learning statistics</string>
+    <string name="activity">Activity</string>
+    <string name="streak">Streak</string>
+    <string name="reviews">Reviews</string>
+    <string name="new_cards">New</string>
+    <string name="learning_cards">Learning</string>
+    <string name="mature_cards">Mature</string>
+    <string name="total_reviews">Total reviews</string>
+    <string name="less">Less</string>
+    <string name="more">More</string>
+    <string name="history">History</string>
+
+    <string name="create_markdown_file">Create markdown file</string>
+    <string name="create_canvas_file">Create canvas file</string>
+    <string name="upload_file">Upload file</string>
+    <string name="upload_as_resource">Upload as resource</string>
+    <string name="export_as_zip">Export as Zip</string>
+    <string name="show_in_finder">Show in finder</string>
+    <string name="change_color">Change color</string>
+
+    <!-- Collection filters & columns -->
+    <string name="filter_all">All</string>
+    <string name="filter_todo">To-do</string>
+    <string name="filter_tag">Filter tag</string>
+    <string name="tag_filter_active">Tag: %1$s  ✕</string>
+    <string name="col_word">Word</string>
+    <string name="col_example">Example</string>
+    <string name="points_abbr">Pts</string>
+    <string name="col_modified">Modified</string>
+    <string name="time_just_now">just now</string>
+    <string name="time_minutes_ago">%1$sm ago</string>
+    <string name="time_hours_ago">%1$sh ago</string>
+    <string name="time_days_ago">%1$sd ago</string>
+
+    <!-- Review modes -->
+    <string name="mode_flashcard">Flashcard</string>
+    <string name="mode_choice">Choice</string>
+    <string name="mode_typing">Typing</string>
+    <string name="mode_cloze">Cloze</string>
+
+    <!-- Add collection row dialog -->
+    <string name="cat_word">Word</string>
+    <string name="cat_video">Video</string>
+    <string name="cat_book">Book</string>
+    <string name="cat_anime">Anime</string>
+    <string name="add_row_name_word">Word / Name (Required)</string>
+    <string name="add_row_name_video">Video Title (Required)</string>
+    <string name="add_row_name_book">Book Title (Required)</string>
+    <string name="add_row_name_anime">Anime Title (Required)</string>
+    <string name="add_row_name_all">Title / Name (Required)</string>
+    <string name="add_row_translation_book">Author / Description / Notes</string>
+    <string name="add_row_translation_anime">Notes / Description</string>
+    <string name="add_row_weblink_video">YouTube / Web Link</string>
+    <string name="add_row_weblink_book">Website / Link</string>
+    <string name="add_row_weblink_anime">Watch / Stream Link</string>
+    <string name="add_row_total_pages">Total Pages</string>
+    <string name="add_row_total_episodes">Total Episodes</string>
+    <string name="add_row_progress_max">Progress Max</string>
+
+    <!-- Misc labels & content descriptions -->
+    <string name="add_image">Add Image</string>
+    <string name="cd_add">Add</string>
+    <string name="open_pdf">Open PDF</string>
+    <string name="open_link">Open Link</string>
+    <string name="play_video">Play Video</string>
+    <string name="pdf_preview">PDF Preview</string>
+    <string name="brightness">Brightness</string>
+
+    <!-- Review session: card direction + leech surfacing -->
+    <string name="direction_forward">Forward</string>
+    <string name="direction_reverse">Reverse</string>
+    <string name="direction_mixed">Mixed</string>
+    <string name="leech">Leech</string>
+    <string name="tap_to_reveal">Tap to reveal</string>
+
+    <!-- Grammatical metadata (L4) -->
+    <string name="part_of_speech">Part of speech</string>
+    <string name="gender">Gender</string>
+
+    <!-- Note templates (Z5) -->
+    <string name="tpl_blank">Blank note</string>
+    <string name="tpl_daily">Daily note</string>
+    <string name="tpl_vocabulary">Vocabulary entry</string>
+    <string name="tpl_book">Book note</string>
+
+    <!-- Outgoing links panel (Z7) -->
+    <string name="links_from_here_count">Links from here (%1$s)</string>
+
+    <!-- Unlinked mentions panel (Z1) -->
+    <string name="unlinked_mentions_count">Unlinked mentions (%1$s)</string>
+    <string name="link_mention">Link</string>
+
+    <!-- Daily note (Z4) -->
+    <string name="today">Today</string>
+
+    <!-- Dictionary lookup (L8) -->
+    <string name="dict_lookup">Dictionary</string>
+    <string name="dict_search">Search</string>
+    <string name="dict_not_found">No definition found</string>
+    <string name="dict_add">Add card</string>
+
+    <!-- Outline / ToC panel (Z7b) -->
+    <string name="outline_count">Outline (%1$s)</string>
+
+    <!-- Vocabulary coverage (L9) -->
+    <string name="coverage_label">Coverage</string>
+
+    <!-- Note spaced review (B3) -->
+    <string name="review_note">Review</string>
+    <string name="review_new">New</string>
+    <string name="review_due">Due</string>
+    <string name="review_next_in_days">Next in %1$s d</string>
+    <string name="page_number">Page %1$s</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_date_newest">Newest</string>
+    <string name="sort_date_oldest">Oldest</string>
+    <string name="sort_book">Book</string>
+    <string name="sort_page">Page</string>
+    <string name="all_books">All books</string>
+    <string name="no_annotations">No annotations yet</string>
+
+    <!-- Practice / MIDI trainer -->
+    <string name="practice">Practice</string>
+    <string name="sight_reading">Sight-reading</string>
+    <string name="play_along">Play along</string>
+    <string name="ear_training">Ear training</string>
+    <string name="play_what_you_hear">Play what you hear</string>
+    <string name="sight_reading_desc">Read a note on the staff and play it on your keyboard.</string>
+    <string name="play_along_desc">Step through a MIDI file note by note.</string>
+    <string name="ear_training_desc">Identify intervals and chords by ear.</string>
+    <string name="play_what_you_hear_desc">Hear a short phrase, then play it back.</string>
+    <string name="midi_device">MIDI device</string>
+    <string name="no_midi_device">No MIDI device — use the on-screen piano</string>
+    <string name="on_screen_piano">On-screen piano</string>
+    <string name="refresh_devices">Refresh</string>
+    <string name="recent_notes">Recent notes</string>
+    <string name="coming_soon">Coming soon</string>
+    <string name="score">Score</string>
+    <string name="wrong">Wrong ✗</string>
+    <string name="next">Next</string>
+    <string name="difficulty">Difficulty</string>
+    <string name="treble_clef">Treble</string>
+    <string name="bass_clef">Bass</string>
+    <string name="grand_staff">Grand staff</string>
+    <string name="exercise_source">Source</string>
+    <string name="generated_exercises">Built-in exercises</string>
+    <string name="workspace_midi">Workspace MIDI files</string>
+    <string name="no_midi_files">No MIDI files in this workspace</string>
+    <string name="interval">Interval</string>
+    <string name="chord">Chord</string>
+    <string name="replay">Replay</string>
+    <string name="accuracy">Accuracy</string>
+    <string name="identify_by_ear">Play or pick what you hear</string>
+    <string name="duplicate_entry_error">Cannot create a duplicate — an item with this name already exists</string>
+    <string name="entries_count">%1$s entries</string>
+    <string name="srs_enable">Enable flashcards</string>
+    <string name="srs_disable">Disable flashcards</string>
+    <string name="active_cards">Active cards</string>
+    <string name="active_cards_count">%1$s active</string>
+    <string name="active_cards_dialog_title">Active cards by collection</string>
+    <string name="mode_needs_translation">Add a translation to this card to use Choice and Typing</string>
+    <string name="mode_needs_cloze">Add a cloze example like {{c1::word}} to use Cloze</string>
+</resources>

@@ -1,0 +1,12 @@
+-- Reviewable notes (B3): per-note spaced-repetition state. New table, so there is
+-- nothing to backfill — existing workspaces gain it empty.
+CREATE TABLE NoteReview (
+  relativePath TEXT NOT NULL PRIMARY KEY,
+  nextReviewTime INTEGER,
+  intervalDays REAL,
+  easeFactor REAL,
+  reviewCount INTEGER,
+  lapses INTEGER,
+  lastReviewedTime INTEGER,
+  modifiedTime INTEGER NOT NULL
+);

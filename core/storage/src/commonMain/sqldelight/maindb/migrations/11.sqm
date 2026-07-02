@@ -1,0 +1,36 @@
+-- Stable cross-device identity (uuid) for the sync row-level merge engine.
+--
+-- Local AUTOINCREMENT ids are not stable across devices (each device assigns 1,2,3… to
+-- different logical rows), so the merge keys on `uuid` instead and remaps foreign keys
+-- through it.
+--
+-- Backfill is deterministic ('Table:id'), NOT random, on purpose: before this version the
+-- whole sqlite.db was synced as one binary blob (last-write-wins), so every device's tables
+-- were byte-identical at the last sync — the same logical row has the same id everywhere.
+-- A deterministic backfill therefore assigns the SAME uuid to that row on every device, so the
+-- first merge dedupes correctly instead of duplicating. New rows inserted after this migration
+-- get a random uuid from the app.
+
+ALTER TABLE DataCollection ADD COLUMN uuid TEXT NOT NULL DEFAULT '';
+UPDATE DataCollection SET uuid = 'DataCollection:' || id WHERE uuid = '';
+
+ALTER TABLE DataCollectionRow ADD COLUMN uuid TEXT NOT NULL DEFAULT '';
+UPDATE DataCollectionRow SET uuid = 'DataCollectionRow:' || id WHERE uuid = '';
+
+ALTER TABLE Annotation ADD COLUMN uuid TEXT NOT NULL DEFAULT '';
+UPDATE Annotation SET uuid = 'Annotation:' || id WHERE uuid = '';
+
+ALTER TABLE Tag ADD COLUMN uuid TEXT NOT NULL DEFAULT '';
+UPDATE Tag SET uuid = 'Tag:' || id WHERE uuid = '';
+
+ALTER TABLE TagToTag ADD COLUMN uuid TEXT NOT NULL DEFAULT '';
+UPDATE TagToTag SET uuid = 'TagToTag:' || id WHERE uuid = '';
+
+ALTER TABLE TagCollectionRow ADD COLUMN uuid TEXT NOT NULL DEFAULT '';
+UPDATE TagCollectionRow SET uuid = 'TagCollectionRow:' || id WHERE uuid = '';
+
+ALTER TABLE TagFileNode ADD COLUMN uuid TEXT NOT NULL DEFAULT '';
+UPDATE TagFileNode SET uuid = 'TagFileNode:' || id WHERE uuid = '';
+
+ALTER TABLE TagAnnotation ADD COLUMN uuid TEXT NOT NULL DEFAULT '';
+UPDATE TagAnnotation SET uuid = 'TagAnnotation:' || id WHERE uuid = '';

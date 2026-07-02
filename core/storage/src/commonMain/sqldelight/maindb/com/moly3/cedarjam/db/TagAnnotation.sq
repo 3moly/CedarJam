@@ -1,0 +1,27 @@
+CREATE TABLE TagAnnotation (
+    id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+
+    createdTime INTEGER NOT NULL,
+
+    tagId INTEGER NOT NULL,
+    annotationId INTEGER NOT NULL,
+-- Stable cross-device identity for the sync merge engine. See migrations/11.sqm.
+    uuid TEXT NOT NULL DEFAULT '',
+    FOREIGN KEY (annotationId) REFERENCES Annotation(id) ON UPDATE CASCADE ON DELETE CASCADE,
+    FOREIGN KEY(tagId) REFERENCES Tag(id) ON UPDATE CASCADE ON DELETE CASCADE
+);
+
+selectAll:
+SELECT *
+FROM TagAnnotation;
+
+delete:
+DELETE FROM TagAnnotation
+WHERE id = :id;
+
+insertObject:
+INSERT INTO TagAnnotation(createdTime,tagId,annotationId,uuid)
+VALUES ?;
+
+lastInsertId:
+SELECT last_insert_rowid();

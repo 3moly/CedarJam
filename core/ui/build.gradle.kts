@@ -1,0 +1,79 @@
+plugins {
+    alias(libs.plugins.kotlinMultiplatform)
+    alias(libs.plugins.android.kotlin.multiplatform.library)
+    alias(libs.plugins.compose)
+    alias(libs.plugins.compose.compiler)
+    alias(libs.plugins.serialization)
+    alias(libs.plugins.kover)
+}
+
+kover {
+    currentProject {
+        createVariant("custom") {
+            add("jvm")
+        }
+    }
+}
+
+kotlin {
+    android {
+        namespace = "com.moly3.cedarjam.ui"
+        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        androidResources {
+            enable = true
+        }
+    }
+    jvm()
+    listOf(iosArm64(), iosSimulatorArm64())
+    sourceSets {
+        commonMain.dependencies {
+
+            implementation(projects.core.domain)
+
+            implementation(libs.shared.logger.kermit)
+            implementation(libs.coroutines)
+            implementation(libs.serialization)
+
+            api(libs.compose.material3)
+            implementation(libs.compose.material)
+            api(libs.compose.runtime)
+            api(libs.compose.foundation)
+            api(libs.compose.ui)
+            api(libs.compose.ui.tooling.preview)
+            api(libs.compose.components.resources)
+
+            api(libs.haze)
+
+            api(libs.coil.compose)
+            implementation(libs.videoplayer)
+            api(libs.dnd)
+            api(libs.lazytable)
+            api(libs.localina)
+            api(libs.liquid)
+            api(libs.zoomimage.compose.coil3)
+            api(libs.compose.lazyflow)
+            api(libs.compose.lazyflow.core)
+            implementation(libs.compose.data.viz)
+            implementation("com.shakster:gifkt:0.3.2")
+            implementation("com.shakster:gifkt-compose:0.3.2")
+        }
+        commonTest.dependencies {
+            implementation(libs.kotlin.test)
+        }
+        jvmMain.dependencies {
+            implementation(libs.skiko)
+            implementation(libs.pdfbox)
+        }
+        androidMain.dependencies {
+            implementation(libs.compose.ui.tooling)
+        }
+        iosMain.dependencies {
+            implementation(libs.skiko)
+        }
+    }
+}
+compose.resources {
+    publicResClass = true
+    packageOfResClass = "com.moly3.cedarjam.ui"
+    generateResClass = auto
+}

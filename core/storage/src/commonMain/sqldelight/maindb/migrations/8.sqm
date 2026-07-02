@@ -1,0 +1,4 @@
+-- Content language for a collection (L6 — language profile). Nullable, so every
+-- existing collection migrates as "unset" and nothing is lost. Stores a BCP-47-ish
+-- code ("ja", "de", "zh", …) matching the LanguageComboBox list.
+ALTER TABLE DataCollection ADD COLUMN language TEXT;

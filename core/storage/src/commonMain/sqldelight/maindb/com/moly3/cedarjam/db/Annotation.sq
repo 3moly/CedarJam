@@ -1,0 +1,70 @@
+CREATE TABLE Annotation (
+  id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+  dataPath TEXT NOT NULL, -- relativePath
+  dataPoint REAL NOT NULL, -- page of PDF
+  description TEXT NOT NULL, -- text of PDF
+
+  createdTime INTEGER NOT NULL,
+  modifiedTime INTEGER NOT NULL,
+
+  posX REAL NOT NULL, -- 0f .. 1f
+  posY REAL NOT NULL, -- 0f .. 1f
+  width REAL NOT NULL, -- 0f .. 1f
+  height REAL NOT NULL, -- 0f .. 1f
+
+  rowId INTEGER,
+-- Stable cross-device identity for the sync merge engine. See migrations/11.sqm.
+  uuid TEXT NOT NULL DEFAULT '',
+  FOREIGN KEY (rowId) REFERENCES DataCollectionRow(id) ON UPDATE CASCADE ON DELETE CASCADE
+);
+
+selectAll:
+SELECT *
+FROM Annotation;
+
+
+-- selectByDataPath:
+-- SELECT *
+-- FROM Annotation
+-- WHERE dataPath = :searchPath;
+
+selectByDataPath:
+SELECT *
+FROM Annotation
+WHERE dataPath LIKE :searchPath;
+
+delete:
+DELETE FROM Annotation
+WHERE id = :id;
+
+insertNew:
+INSERT INTO Annotation(dataPath, dataPoint, description, createdTime, modifiedTime,posX,posY,width,height, rowId, uuid)
+VALUES ?;
+
+-- Sync merge: overwrite a row identified by its stable uuid (last-write-wins).
+mergeUpdateByUuid:
+UPDATE Annotation
+SET dataPath = :dataPath,
+    dataPoint = :dataPoint,
+    description = :description,
+    createdTime = :createdTime,
+    modifiedTime = :modifiedTime,
+    posX = :posX,
+    posY = :posY,
+    width = :width,
+    height = :height,
+    rowId = :rowId
+WHERE uuid = :uuid;
+
+updateDataPath:
+UPDATE Annotation
+SET dataPath = :newFileRelativePath
+WHERE dataPath = :oldFileRelativePath;
+
+updateDataPathById:
+UPDATE Annotation
+SET dataPath = :newFileRelativePath
+WHERE id = :id;
+
+lastInsertId:
+SELECT last_insert_rowid();

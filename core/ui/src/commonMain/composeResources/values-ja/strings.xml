@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+    <string name="home">ホーム</string>
+    <string name="graph">グラフ</string>
+    <string name="tags">タグ</string>
+    <string name="collections">コレクション</string>
+    <string name="resources">リソース</string>
+    <string name="files">ファイル</string>
+    <string name="storage">ストレージ</string>
+
+    <string name="f_settings_title">設定</string>
+    <string name="f_settings_options">オプション</string>
+    <string name="f_settings_general_title">一般</string>
+    <string name="f_settings_general_appearance">外観</string>
+    <string name="language">言語</string>
+    <string name="primary_color">プライマリカラー</string>
+    <string name="wiki_links">Wikiリンク</string>
+    <string name="short_name">短い名前</string>
+    <string name="relative_path">相対パス</string>
+    <string name="upload_new_font">フォントをアップロード</string>
+    <string name="density">密度</string>
+    <string name="font_scale">フォントスケール</string>
+    <string name="sync">同期</string>
+    <string name="preparing">準備中…</string>
+
+    <string name="theme">テーマ</string>
+    <string name="light">ライト</string>
+    <string name="dark">ダーク</string>
+
+    <string name="create_new_workspace">新しいワークスペースを作成</string>
+    <string name="workspace_name">ワークスペース名</string>
+    <string name="workspace_fullpath">ワークスペースのフルパス</string>
+    <string name="workspaces">ワークスペース</string>
+    <string name="create_workspace">ワークスペースを作成</string>
+    <string name="select_workspace">ワークスペースを選択</string>
+    <string name="database_not_created">データベースが作成されていません</string>
+    <string name="create_database">このワークスペースのデータベースを作成</string>
+
+    <string name="create">作成</string>
+    <string name="cancel">キャンセル</string>
+    <string name="delete">削除</string>
+    <string name="done">完了</string>
+    <string name="select">選択</string>
+    <string name="rename">名前を変更</string>
+    <string name="connect">接続</string>
+    <string name="compress">圧縮</string>
+    <string name="change_type">種類を変更</string>
+    <string name="search">検索…</string>
+    <string name="untitled">無題</string>
+    <string name="delete_this_item">この項目を削除しますか？</string>
+
+    <string name="review">レビュー</string>
+    <string name="study">学習</string>
+    <string name="show_answer">答えを表示</string>
+    <string name="check">チェック</string>
+    <string name="again">もう一度</string>
+    <string name="hard">難しい</string>
+    <string name="good">普通</string>
+    <string name="easy">簡単</string>
+    <string name="nothing_due">期限のカードはありません 🎉</string>
+    <string name="flash_cards">フラッシュカード</string>
+
+    <string name="import_action">インポート</string>
+    <string name="import_rows">行をインポート</string>
+    <string name="import_paste_hint">1行に1項目を貼り付けてください。列（Tab、; または ,）は名前、翻訳、発音、例に対応します。</string>
+    <string name="export_to_anki">Ankiにエクスポート</string>
+    <string name="import_from_anki">Ankiからインポート</string>
+    <string name="quick_add_hint">クイック追加 — 単語を入力してEnterを押す</string>
+    <string name="save_view">ビューを保存</string>
+    <string name="create_collection_row">コレクション行を作成</string>
+
+    <string name="add_tag">タグを追加</string>
+    <string name="open_row">行を開く</string>
+    <string name="delete_row">行を削除</string>
+    <string name="no_image">画像なし</string>
+    <string name="no_video">動画なし</string>
+    <string name="search_tags">タグを検索…</string>
+    <string name="no_tags_found">タグが見つかりません</string>
+    <string name="select_tag">タグを選択</string>
+    <string name="link_tag_to_tag">タグ同士をリンク</string>
+    <string name="connect_tags">タグを接続</string>
+    <string name="first_tag">最初のタグ</string>
+    <string name="second_tag">2番目のタグ</string>
+    <string name="linked_connections">件のリンク</string>
+    <string name="linked_references_tags">リンクされた参照（タグ）</string>
+
+    <string name="add_property">プロパティを追加</string>
+    <string name="annotation_label">注釈:</string>
+    <string name="translation">翻訳</string>
+    <string name="pronunciation">発音</string>
+    <string name="example_sentence">例文</string>
+    <string name="mod_time">更新日時</string>
+    <string name="web_link">ウェブリンク</string>
+    <string name="file_path">ファイルパス</string>
+    <string name="rating_stars">評価 / スター</string>
+    <string name="srs_title">間隔反復 (SRS)</string>
+    <string name="srs_next_review">次回レビュー</string>
+    <string name="srs_interval">間隔</string>
+    <string name="srs_ease">易しさ因子</string>
+    <string name="srs_reviews">レビュー回数</string>
+    <string name="srs_lapses">忘却回数</string>
+    <string name="srs_last_reviewed">前回レビュー</string>
+    <string name="progress_current">現在の進捗</string>
+    <string name="progress_max">最大進捗</string>
+    <string name="completed">完了</string>
+    <string name="created_time">作成日時</string>
+    <string name="open_in_browser">ブラウザで開く</string>
+    <string name="open_file">ファイルを開く</string>
+    <string name="srs_no_history">SRS履歴なし</string>
+
+    <string name="due">期限</string>
+    <string name="this_week">今週</string>
+    <string name="words">単語</string>
+    <string name="lists">リスト</string>
+    <string name="points">ポイント</string>
+
+    <string name="command_palette_hint">コレクション、タグ、ノートへ移動…</string>
+    <string name="select_color">色を選択</string>
+    <string name="add_config">設定を追加</string>
+    <string name="new_config_name">新しい設定名</string>
+
+    <string name="name">名前</string>
+    <string name="progress">進捗</string>
+    <string name="rows">行</string>
+    <string name="annotations">注釈</string>
+    <string name="unknown">不明</string>
+    <string name="database_label">データベース:</string>
+    <string name="file_types">ファイルの種類:</string>
+    <string name="storage_by_extension">拡張子別のストレージ:</string>
+    <string name="to_download">ダウンロード予定…</string>
+    <string name="to_upload">アップロード予定…</string>
+    <string name="highlight">ハイライト</string>
+
+    <string name="reviewed_cards">%1$s枚のカードを復習しました 🎉</string>
+    <string name="answer_is">答え: %1$s</string>
+    <string name="correct">正解 ✓</string>
+    <string name="linked_references_count">リンクされた参照 (%1$s)</string>
+    <string name="files_size">ファイルサイズ: %1$s</string>
+    <string name="all_files">全ファイル: %1$s</string>
+    <string name="progress_label">進捗: %1$s/%2$s</string>
+    <string name="row_label">行 %1$s</string>
+    <string name="page_label">ページ: %1$s</string>
+    <string name="stars_count">%1$s スター</string>
+    <string name="node_collection">コレクション %1$s</string>
+    <string name="node_collection_row">コレクション行 %1$s</string>
+    <string name="node_file">ファイル %1$s</string>
+    <string name="node_unknown">不明: %1$s</string>
+
+    <string name="learning_statistics">学習統計</string>
+    <string name="activity">アクティビティ</string>
+    <string name="streak">連続記録</string>
+    <string name="reviews">復習</string>
+    <string name="new_cards">新規</string>
+    <string name="learning_cards">学習中</string>
+    <string name="mature_cards">習得済み</string>
+    <string name="total_reviews">総復習数</string>
+    <string name="less">少ない</string>
+    <string name="more">多い</string>
+    <string name="history">履歴</string>
+
+    <string name="create_markdown_file">Markdownファイルを作成</string>
+    <string name="create_canvas_file">キャンバスファイルを作成</string>
+    <string name="upload_file">ファイルをアップロード</string>
+    <string name="upload_as_resource">リソースとしてアップロード</string>
+    <string name="export_as_zip">Zipとしてエクスポート</string>
+    <string name="show_in_finder">Finderで表示</string>
+    <string name="change_color">色を変更</string>
+
+    <!-- Collection filters & columns -->
+    <string name="filter_all">すべて</string>
+    <string name="filter_todo">未完了</string>
+    <string name="filter_tag">タグで絞り込み</string>
+    <string name="tag_filter_active">タグ: %1$s  ✕</string>
+    <string name="col_word">単語</string>
+    <string name="col_example">例</string>
+    <string name="points_abbr">点</string>
+    <string name="col_modified">更新</string>
+    <string name="time_just_now">たった今</string>
+    <string name="time_minutes_ago">%1$s分前</string>
+    <string name="time_hours_ago">%1$s時間前</string>
+    <string name="time_days_ago">%1$s日前</string>
+
+    <!-- Review modes -->
+    <string name="mode_flashcard">フラッシュカード</string>
+    <string name="mode_choice">選択</string>
+    <string name="mode_typing">入力</string>
+    <string name="mode_cloze">穴埋め</string>
+
+    <!-- Add collection row dialog -->
+    <string name="cat_word">単語</string>
+    <string name="cat_video">動画</string>
+    <string name="cat_book">書籍</string>
+    <string name="cat_anime">アニメ</string>
+    <string name="add_row_name_word">単語 / 名前（必須）</string>
+    <string name="add_row_name_video">動画のタイトル（必須）</string>
+    <string name="add_row_name_book">本のタイトル（必須）</string>
+    <string name="add_row_name_anime">アニメのタイトル（必須）</string>
+    <string name="add_row_name_all">タイトル / 名前（必須）</string>
+    <string name="add_row_translation_book">著者 / 説明 / メモ</string>
+    <string name="add_row_translation_anime">メモ / 説明</string>
+    <string name="add_row_weblink_video">YouTube / ウェブリンク</string>
+    <string name="add_row_weblink_book">ウェブサイト / リンク</string>
+    <string name="add_row_weblink_anime">視聴 / ストリームリンク</string>
+    <string name="add_row_total_pages">総ページ数</string>
+    <string name="add_row_total_episodes">総エピソード数</string>
+    <string name="add_row_progress_max">進捗の最大値</string>
+
+    <!-- Misc labels & content descriptions -->
+    <string name="add_image">画像を追加</string>
+    <string name="cd_add">追加</string>
+    <string name="open_pdf">PDFを開く</string>
+    <string name="open_link">リンクを開く</string>
+    <string name="play_video">動画を再生</string>
+    <string name="pdf_preview">PDFプレビュー</string>
+    <string name="brightness">明るさ</string>
+
+    <string name="direction_forward">正方向</string>
+    <string name="direction_reverse">逆方向</string>
+    <string name="direction_mixed">ミックス</string>
+    <string name="leech">難問</string>
+    <string name="tap_to_reveal">タップして表示</string>
+
+    <string name="part_of_speech">品詞</string>
+    <string name="gender">性</string>
+
+    <string name="tpl_blank">空白のノート</string>
+    <string name="tpl_daily">デイリーノート</string>
+    <string name="tpl_vocabulary">単語エントリ</string>
+    <string name="tpl_book">書籍ノート</string>
+
+    <string name="links_from_here_count">このノートからのリンク (%1$s)</string>
+
+    <string name="unlinked_mentions_count">未リンクの言及 (%1$s)</string>
+    <string name="link_mention">リンク</string>
+
+    <string name="today">今日</string>
+
+    <string name="dict_lookup">辞書</string>
+    <string name="dict_search">検索</string>
+    <string name="dict_not_found">定義が見つかりません</string>
+    <string name="dict_add">カードを追加</string>
+
+    <string name="outline_count">アウトライン (%1$s)</string>
+
+    <string name="coverage_label">カバー率</string>
+
+    <string name="review_note">復習</string>
+    <string name="review_new">新規</string>
+    <string name="review_due">期限</string>
+    <string name="review_next_in_days">あと %1$s 日</string>
+    <string name="page_number">%1$s ページ</string>
+    <string name="sort_by">並び替え</string>
+    <string name="sort_date_newest">新しい順</string>
+    <string name="sort_date_oldest">古い順</string>
+    <string name="sort_book">本</string>
+    <string name="sort_page">ページ</string>
+    <string name="all_books">すべての本</string>
+    <string name="no_annotations">まだ注釈はありません</string>
+
+    <!-- Practice / MIDI trainer -->
+    <string name="practice">練習</string>
+    <string name="sight_reading">初見演奏</string>
+    <string name="play_along">弾いて合わせる</string>
+    <string name="ear_training">聴音</string>
+    <string name="play_what_you_hear">聞いた音を弾く</string>
+    <string name="sight_reading_desc">譜面の音符を読んで鍵盤で弾きます。</string>
+    <string name="play_along_desc">MIDIファイルを1音ずつ進めます。</string>
+    <string name="ear_training_desc">音程や和音を聴いて当てます。</string>
+    <string name="play_what_you_hear_desc">短いフレーズを聞いて弾き返します。</string>
+    <string name="midi_device">MIDIデバイス</string>
+    <string name="no_midi_device">MIDIデバイスがありません — 画面の鍵盤を使ってください</string>
+    <string name="on_screen_piano">画面の鍵盤</string>
+    <string name="refresh_devices">更新</string>
+    <string name="recent_notes">最近の音符</string>
+    <string name="coming_soon">近日公開</string>
+    <string name="score">スコア</string>
+    <string name="wrong">不正解 ✗</string>
+    <string name="next">次へ</string>
+    <string name="difficulty">難易度</string>
+    <string name="treble_clef">ト音記号</string>
+    <string name="bass_clef">ヘ音記号</string>
+    <string name="grand_staff">大譜表</string>
+    <string name="exercise_source">ソース</string>
+    <string name="generated_exercises">組み込み練習</string>
+    <string name="workspace_midi">ワークスペースのMIDIファイル</string>
+    <string name="no_midi_files">このワークスペースにMIDIファイルはありません</string>
+    <string name="interval">音程</string>
+    <string name="chord">和音</string>
+    <string name="replay">もう一度</string>
+    <string name="accuracy">正確さ</string>
+    <string name="identify_by_ear">聞こえた音を弾くか選びます</string>
+    <string name="duplicate_entry_error">重複は作成できません。同じ名前の項目が既に存在します</string>
+    <string name="entries_count">%1$s件</string>
+    <string name="srs_enable">フラッシュカードを有効化</string>
+    <string name="srs_disable">フラッシュカードを無効化</string>
+    <string name="active_cards">アクティブなカード</string>
+    <string name="active_cards_count">アクティブ %1$s件</string>
+    <string name="active_cards_dialog_title">コレクション別のアクティブなカード</string>
+    <string name="mode_needs_translation">「選択」と「入力」を使うにはこのカードに訳語を追加してください</string>
+    <string name="mode_needs_cloze">「穴埋め」を使うには {{c1::単語}} のような穴埋め例文を追加してください</string>
+</resources>

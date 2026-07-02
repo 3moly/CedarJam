@@ -1,0 +1,72 @@
+CREATE TABLE DataCollection (
+    id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    viewType INTEGER,
+    createdTime INTEGER NOT NULL,
+    modifiedTime INTEGER NOT NULL,
+-- Content/study language of this collection (L6). Nullable = unset. See migrations/8.sqm.
+    language TEXT,
+-- Stable cross-device identity used by the sync merge engine (local `id` is not stable
+-- across devices). Assigned on insert; legacy rows backfilled in migrations/11.sqm.
+    uuid TEXT NOT NULL DEFAULT '',
+-- Whether this collection participates in flashcard/SRS learning (0 = off). When off, the
+-- Study button is hidden and per-row SRS stats are not shown. See migrations/12.sqm.
+    srsEnabled INTEGER NOT NULL DEFAULT 0
+);
+
+selectAll:
+SELECT *
+FROM DataCollection;
+
+selectById:
+SELECT *
+FROM DataCollection
+WHERE id = :id;
+
+delete:
+DELETE FROM DataCollection
+WHERE id = :id;
+
+insertObject:
+INSERT INTO DataCollection(name,viewType,createdTime,modifiedTime,language,uuid,srsEnabled)
+VALUES ?;
+
+-- Sync merge: overwrite a row identified by its stable uuid (last-write-wins).
+mergeUpdateByUuid:
+UPDATE DataCollection
+SET name = :name,
+    viewType = :viewType,
+    createdTime = :createdTime,
+    modifiedTime = :modifiedTime,
+    language = :language,
+    srsEnabled = :srsEnabled
+WHERE uuid = :uuid;
+
+rename:
+UPDATE DataCollection
+SET name = :newName,
+    modifiedTime = :modifiedTime
+WHERE id = :id
+  AND name <> :newName;
+
+updateViewType:
+UPDATE DataCollection
+SET viewType = :viewType,
+    modifiedTime = :modifiedTime
+WHERE id = :id
+ AND viewType <> :viewType;
+
+updateLanguage:
+UPDATE DataCollection
+SET language = :language,
+    modifiedTime = :modifiedTime
+WHERE id = :id;
+
+updateSrsEnabled:
+UPDATE DataCollection
+SET srsEnabled = :srsEnabled,
+    modifiedTime = :modifiedTime
+WHERE id = :id;
+
+lastInsertId:
+SELECT last_insert_rowid();

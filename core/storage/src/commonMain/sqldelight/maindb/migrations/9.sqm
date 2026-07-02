@@ -1,0 +1,5 @@
+-- Grammatical metadata for a vocabulary row (L4). Both nullable, so existing rows
+-- migrate cleanly as "unset". partOfSpeech = noun/verb/adj…; gender = grammatical
+-- gender (der/die/das, m/f/n, …) — free text so any language's scheme fits.
+ALTER TABLE DataCollectionRow ADD COLUMN partOfSpeech TEXT;
+ALTER TABLE DataCollectionRow ADD COLUMN gender TEXT;

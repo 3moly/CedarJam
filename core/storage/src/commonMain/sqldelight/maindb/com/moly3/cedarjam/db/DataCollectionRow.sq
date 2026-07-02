@@ -1,0 +1,278 @@
+CREATE TABLE DataCollectionRow (
+  id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+
+  currentProgress REAL,
+  progressMax REAL,
+  webLink TEXT,
+
+  isCompleted INTEGER,
+
+  translation TEXT,
+  exampleSentence TEXT,
+  pronunciation TEXT,
+
+-- GRAMMATICAL METADATA (L4) — nullable; NULL means "unset". See migrations/9.sqm.
+  partOfSpeech TEXT,
+  gender TEXT,
+
+  createdTime INTEGER NOT NULL,
+  modifiedTime INTEGER NOT NULL,
+
+  points INTEGER,
+
+-- SPACED REPETITION (SRS) — all nullable; NULL means "new / never reviewed"
+  nextReviewTime INTEGER,
+  intervalDays REAL,
+  easeFactor REAL,
+  reviewCount INTEGER,
+  lapses INTEGER,
+  lastReviewedTime INTEGER,
+
+-- FOREIGN KEYS
+  collectionId INTEGER NOT NULL,
+  fileRelativePath TEXT,
+  imgRelativePath TEXT,
+-- Stable cross-device identity for the sync merge engine. See migrations/11.sqm.
+  uuid TEXT NOT NULL DEFAULT '',
+  FOREIGN KEY(collectionId) REFERENCES DataCollection(id) ON UPDATE CASCADE ON DELETE CASCADE
+);
+
+updatePartial:
+UPDATE DataCollectionRow
+SET
+  name             = COALESCE(:name, name),
+  translation      = COALESCE(:translation, translation),
+  pronunciation    = COALESCE(:pronunciation, pronunciation),
+  webLink    = COALESCE(:webLink, webLink),
+  exampleSentence    = COALESCE(:exampleSentence, exampleSentence),
+  fileRelativePath    = COALESCE(:fileRelativePath, fileRelativePath),
+  imgRelativePath    = COALESCE(:imgRelativePath, imgRelativePath),
+  points    = COALESCE(:points, points),
+  modifiedTime     = :modifiedTime
+WHERE id = :id;
+
+selectAll:
+SELECT *
+FROM DataCollectionRow;
+
+selectById:
+SELECT *
+FROM DataCollectionRow
+WHERE id = :id;
+
+selectByCollectionId:
+SELECT *
+FROM DataCollectionRow
+WHERE collectionId = :id;
+
+selectByFileRelativePath:
+SELECT *
+FROM DataCollectionRow
+WHERE fileRelativePath = :fileRelativePath;
+
+getPaginatedItemsByCollectionId:
+SELECT *
+FROM DataCollectionRow
+WHERE collectionId = :id
+ORDER BY modifiedTime DESC
+LIMIT :pageSize OFFSET :offset;
+
+searchPaginatedItemsByCollectionId:
+SELECT *
+FROM DataCollectionRow
+WHERE collectionId = :id
+AND (:query IS NULL OR name LIKE '%' || :query || '%' OR translation LIKE '%' || :query || '%')
+AND (:completed IS NULL OR COALESCE(isCompleted, 0) = :completed)
+AND (:tagId IS NULL OR id IN (SELECT rowId FROM TagCollectionRow WHERE tagId = :tagId))
+ORDER BY modifiedTime DESC
+LIMIT :pageSize OFFSET :offset;
+
+getCountByCollectionId:
+SELECT COUNT(*) AS totalCount
+FROM DataCollectionRow
+WHERE collectionId = :id;
+
+getSearchCountByCollectionId:
+SELECT COUNT(*) AS totalCount
+FROM DataCollectionRow
+WHERE collectionId = :id
+AND (:query IS NULL OR name LIKE '%' || :query || '%' OR translation LIKE '%' || :query || '%')
+AND (:completed IS NULL OR COALESCE(isCompleted, 0) = :completed)
+AND (:tagId IS NULL OR id IN (SELECT rowId FROM TagCollectionRow WHERE tagId = :tagId));
+
+getCount:
+SELECT COUNT(*) AS totalCount
+FROM DataCollectionRow;
+
+deleteByCollectionId:
+DELETE FROM DataCollectionRow
+WHERE collectionId = :collectionId;
+
+delete:
+DELETE FROM DataCollectionRow
+WHERE id = :id;
+
+searchByCollectionId:
+SELECT COUNT(*) AS totalCount
+FROM DataCollectionRow
+WHERE name = :name AND collectionId = :collectionId;
+
+insertObject:
+INSERT INTO DataCollectionRow
+(
+name,
+currentProgress,
+progressMax,
+webLink,
+isCompleted,
+translation,
+exampleSentence,
+pronunciation,
+partOfSpeech,
+gender,
+createdTime,
+modifiedTime,
+points,
+nextReviewTime,
+intervalDays,
+easeFactor,
+reviewCount,
+lapses,
+lastReviewedTime,
+collectionId,
+fileRelativePath,
+imgRelativePath,
+uuid)
+VALUES ?;
+
+-- Sync merge: overwrite a row identified by its stable uuid (last-write-wins).
+mergeUpdateByUuid:
+UPDATE DataCollectionRow
+SET name = :name,
+    currentProgress = :currentProgress,
+    progressMax = :progressMax,
+    webLink = :webLink,
+    isCompleted = :isCompleted,
+    translation = :translation,
+    exampleSentence = :exampleSentence,
+    pronunciation = :pronunciation,
+    partOfSpeech = :partOfSpeech,
+    gender = :gender,
+    createdTime = :createdTime,
+    modifiedTime = :modifiedTime,
+    points = :points,
+    nextReviewTime = :nextReviewTime,
+    intervalDays = :intervalDays,
+    easeFactor = :easeFactor,
+    reviewCount = :reviewCount,
+    lapses = :lapses,
+    lastReviewedTime = :lastReviewedTime,
+    collectionId = :collectionId,
+    fileRelativePath = :fileRelativePath,
+    imgRelativePath = :imgRelativePath
+WHERE uuid = :uuid;
+
+updateObject:
+UPDATE DataCollectionRow
+SET
+    currentProgress  = :currentProgress,
+    progressMax      = :progressMax,
+    webLink          = :webLink,
+    fileRelativePath = :fileRelativePath,
+    imgRelativePath  = :imgRelativePath,
+    isCompleted      = :isCompleted,
+    translation      = :translation,
+    exampleSentence  = :exampleSentence,
+    pronunciation    = :pronunciation,
+    partOfSpeech     = :partOfSpeech,
+    gender           = :gender,
+    points           = :points,
+    modifiedTime     = :modifiedTime
+WHERE id = :id
+  AND (
+    currentProgress  IS NOT :currentProgress OR
+    progressMax      IS NOT :progressMax OR
+    webLink          IS NOT :webLink OR
+    fileRelativePath IS NOT :fileRelativePath OR
+    imgRelativePath  IS NOT :imgRelativePath OR
+    isCompleted      IS NOT :isCompleted OR
+    translation      IS NOT :translation OR
+    exampleSentence  IS NOT :exampleSentence OR
+    pronunciation    IS NOT :pronunciation OR
+    partOfSpeech     IS NOT :partOfSpeech OR
+    gender           IS NOT :gender OR
+    points           IS NOT :points
+  );
+
+updateProgressByPdf:
+UPDATE DataCollectionRow
+SET currentProgress  = :currentProgress,
+    modifiedTime = :modifiedTime
+WHERE fileRelativePath = :fileRelativePath
+ AND (currentProgress IS NOT :currentProgress);
+
+updateReviewState:
+UPDATE DataCollectionRow
+SET nextReviewTime   = :nextReviewTime,
+    intervalDays     = :intervalDays,
+    easeFactor       = :easeFactor,
+    reviewCount      = :reviewCount,
+    lapses           = :lapses,
+    lastReviewedTime = :lastReviewedTime,
+    modifiedTime     = :modifiedTime
+WHERE id = :id;
+
+getDueRows:
+SELECT *
+FROM DataCollectionRow
+WHERE collectionId = :collectionId
+  AND (nextReviewTime IS NULL OR nextReviewTime <= :now)
+ORDER BY (nextReviewTime IS NULL) DESC, nextReviewTime ASC;
+
+getDueCount:
+SELECT COUNT(*) AS dueCount
+FROM DataCollectionRow
+WHERE collectionId = :collectionId
+  AND (nextReviewTime IS NULL OR nextReviewTime <= :now);
+
+getCompletedCount:
+SELECT COUNT(*) AS completedCount
+FROM DataCollectionRow
+WHERE isCompleted = 1;
+
+getCompletedSince:
+SELECT COUNT(*) AS completedCount
+FROM DataCollectionRow
+WHERE isCompleted = 1 AND modifiedTime >= :since;
+
+getDueCountAll:
+SELECT COUNT(*) AS dueCount
+FROM DataCollectionRow
+WHERE nextReviewTime IS NULL OR nextReviewTime <= :now;
+
+getTotalPoints:
+SELECT CAST(COALESCE(SUM(points), 0) AS INTEGER) AS totalPoints
+FROM DataCollectionRow;
+
+rename:
+UPDATE DataCollectionRow
+SET name = :newName,
+    modifiedTime = :modifiedTime
+WHERE id = :id
+  AND name <> :newName;
+
+
+
+updateFile:
+UPDATE DataCollectionRow
+SET fileRelativePath = :newFileRelativePath
+WHERE fileRelativePath = :oldFileRelativePath;
+
+updateImg:
+UPDATE DataCollectionRow
+SET imgRelativePath = :newFileRelativePath
+WHERE imgRelativePath = :oldFileRelativePath;
+
+lastInsertId:
+SELECT last_insert_rowid();

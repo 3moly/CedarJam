@@ -1,0 +1,8 @@
+-- Spaced-repetition (SRS) columns for DataCollectionRow. All nullable, so
+-- existing rows migrate cleanly as "new / never reviewed".
+ALTER TABLE DataCollectionRow ADD COLUMN nextReviewTime INTEGER;
+ALTER TABLE DataCollectionRow ADD COLUMN intervalDays REAL;
+ALTER TABLE DataCollectionRow ADD COLUMN easeFactor REAL;
+ALTER TABLE DataCollectionRow ADD COLUMN reviewCount INTEGER;
+ALTER TABLE DataCollectionRow ADD COLUMN lapses INTEGER;
+ALTER TABLE DataCollectionRow ADD COLUMN lastReviewedTime INTEGER;
